@@ -21,6 +21,7 @@ use App\Http\Controllers\Admin\JobApplyController;
 //use App\Http\Controllers\Admin\ApplicationController;
 use App\Http\Controllers\Admin\LocationController;
 use App\Http\Controllers\Admin\MdMessageController;
+use App\Http\Controllers\Admin\PaymentMethodController;
 use App\Http\Controllers\Admin\PricePlanController;
 use App\Http\Controllers\Admin\ProjectCategoryController;
 use App\Http\Controllers\Admin\ProjectController;
@@ -247,7 +248,7 @@ Route::prefix('admin')->middleware('auth')->group(function () {
 
     Route::resource('top-destinations', TopDestinationController::class);
 
-
+    Route::resource('payment-methods', PaymentMethodController::class);
     // Branch
     Route::resource('branch', BranchController::class);
 

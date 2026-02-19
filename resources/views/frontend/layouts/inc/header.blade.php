@@ -63,6 +63,7 @@
                                             <li><a href="{{ route('blog') }}">Blog</a></li>
                                             <li><a href="{{ route('contact') }}">Contact</a></li>
                                             <li><a href="{{ route('currency.index') }}">Currency</a></li>
+                                            <li><a href="{{ route('payment.method') }}">Payment Method</a></li>
                                         </ul>
                                     </nav>
                                 </div>
@@ -90,6 +91,7 @@
                                 <li><a href="{{ route('blog') }}">Blog</a></li>
                                 <li><a href="{{ route('contact') }}">Contact</a></li>
                                 <li><a href="{{ route('currency.index') }}">Currency</a></li>
+                                <li><a href="{{ route('payment.method') }}">Payment Method</a></li>
                             </ul>
                         </nav>
                     </div>

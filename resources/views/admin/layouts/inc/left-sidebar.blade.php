@@ -145,7 +145,7 @@ $maskedEmail = $name . '@' . $parts[1];
                     <li class="{{ request()->routeIs('chair-message.*') ? 'active' : '' }}">
                         <a href="{{ route('chair-message.index') }}"><span>Chair's Message</span></a>
                     </li>
-                    
+
                     <li class="{{ request()->routeIs('top-destinations.*') ? 'active' : '' }}">
                         <a href="{{ route('top-destinations.index') }}">
                             <span>Top Destinations</span>
@@ -222,7 +222,7 @@ $maskedEmail = $name . '@' . $parts[1];
                 </a>
             </li>
 
-           
+
             <li class="{{ request()->routeIs('branch.index') ? 'active' : '' }}">
                 <a href="{{ route('branch.index') }}"><i class="zmdi zmdi-pages"></i>
                     <span>Branches</span>
@@ -246,6 +246,29 @@ $maskedEmail = $name . '@' . $parts[1];
                     <span>Client Message</span>
                 </a>
             </li>
+
+            <li class="{{ request()->routeIs('payment-methods.*') ? 'active open' : '' }}">
+                <a href="javascript:void(0);" class="menu-toggle">
+                    <i class="zmdi zmdi-balance"></i>
+                    <span>Payment Methods</span>
+                </a>
+
+                <ul class="ml-menu">
+                    <li class="{{ request()->routeIs('payment-methods.index') ? 'active' : '' }}">
+                        <a href="{{ route('payment-methods.index') }}">
+                            Manage Payment Methods
+                        </a>
+                    </li>
+
+                    <li class="{{ request()->routeIs('payment-methods.create') ? 'active' : '' }}">
+                        <a href="{{ route('payment-methods.create') }}">
+                            Add New Payment Method
+                        </a>
+                    </li>
+                </ul>
+            </li>
+
+
 
             <li class="{{ request()->routeIs('subscriber.index') ? 'active' : '' }}">
                 <a href="{{ route('subscriber.index') }}"><i class="zmdi zmdi-account"></i>

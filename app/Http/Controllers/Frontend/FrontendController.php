@@ -15,6 +15,7 @@ use App\Models\ImageGallery;
 use App\Models\IndustryProduction;
 use App\Models\Location;
 use App\Models\MdMessage;
+use App\Models\PaymentMethod;
 use App\Models\PricePlan;
 use App\Models\Project;
 use App\Models\ProjectCategory;
@@ -273,4 +274,11 @@ class FrontendController extends Controller
         $services = Service::latest()->get();
         return view('frontend.career-detail', compact('career', 'services'));
     }
+
+    public function paymentMethod(){
+        $methods = PaymentMethod::all();
+        return view('frontend.layouts.pages.payment.index', compact('methods'));
+    }
+
+
 }

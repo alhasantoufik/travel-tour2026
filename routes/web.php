@@ -28,6 +28,7 @@ Route::get('/contact', [FrontendController::class, 'contact'])->name('contact');
 Route::get('/service', [FrontendController::class, 'service'])->name('service');
 Route::get('/service-detail/{id}', [FrontendController::class, 'serviceDetail'])->name('service-detail');
 Route::get('/service-item-detail/{id}', [FrontendController::class, 'serviceItemDetail'])->name('serviceItem-detail');
+Route::get('/Payment-methods', [FrontendController::class, 'paymentMethod'])->name('payment.method');
 
 Route::get('/messages', [FrontendController::class, 'message'])->name('message');
 
